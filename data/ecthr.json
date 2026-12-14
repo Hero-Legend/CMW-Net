@@ -1,0 +1,87 @@
+{
+  "dataset": "coastalcph/lex_glue",
+  "revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+  "articles": [
+    "2",
+    "3",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "11",
+    "14",
+    "P1-1"
+  ],
+  "splits": {
+    "train": {
+      "file": "ecthr_a/train-00000-of-00001.parquet",
+      "sha256": "2f263758eb80ec1c532e1c4bde6cbfb2a8ff41378ebec5999aca23929c39cdf4",
+      "rows": 9000,
+      "long": 7242,
+      "cardinality": {
+        "empty": 914,
+        "single": 5924,
+        "multi": 2162
+      },
+      "support": {
+        "2": 505,
+        "3": 1349,
+        "5": 1368,
+        "6": 4704,
+        "8": 710,
+        "9": 41,
+        "10": 291,
+        "11": 110,
+        "14": 141,
+        "P1-1": 1421
+      }
+    },
+    "validation": {
+      "file": "ecthr_a/validation-00000-of-00001.parquet",
+      "sha256": "d74de774cf566f7eea52563b54dec5721de6b7f5a34438c698aa48d7ff9de205",
+      "rows": 1000,
+      "long": 866,
+      "cardinality": {
+        "empty": 175,
+        "single": 627,
+        "multi": 198
+      },
+      "support": {
+        "2": 57,
+        "3": 193,
+        "5": 187,
+        "6": 300,
+        "8": 87,
+        "9": 4,
+        "10": 42,
+        "11": 33,
+        "14": 18,
+        "P1-1": 139
+      }
+    },
+    "test": {
+      "file": "ecthr_a/test-00000-of-00001.parquet",
+      "sha256": "e306383d3ffd3baec21ba7419c03a9d2273f1c0946cf2d5512cf98c81d1a3f8b",
+      "rows": 1000,
+      "long": 887,
+      "cardinality": {
+        "empty": 153,
+        "single": 655,
+        "multi": 192
+      },
+      "support": {
+        "2": 56,
+        "3": 189,
+        "5": 166,
+        "6": 299,
+        "8": 123,
+        "9": 5,
+        "10": 77,
+        "11": 37,
+        "14": 16,
+        "P1-1": 122
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/model.py
+!/data.py
+!/run.py
+!/data/
+/data/*
+!/data/cail.json
+!/data/ecthr.json
